@@ -1,0 +1,24 @@
+def Minimum(Data):
+    Minimum_Num = Data[0]
+    for num in Data:
+       if num < Minimum_Num:
+          Minimum = num
+    return Minimum
+
+
+
+
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+    Result = Minimum(Data)
+    print("Minimum number is: ",Result)
+
+if __name__ == "__main__":
+    main()
+ 

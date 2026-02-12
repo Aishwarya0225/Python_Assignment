@@ -1,0 +1,34 @@
+from functools import reduce
+
+def Check(Data):
+   return Data >= 70 and Data <= 90
+
+def add_by(Data):
+   return Data+10
+
+def product(X,Y):
+   return X*Y
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+
+    FData = list(filter(Check, Data))
+    print("Data After Filter",FData)
+
+    MData = list(map(add_by,FData))
+    print("Data After Map",MData)
+
+    RData = reduce(product,MData)
+    print("Data After Reduce",RData)
+    
+    
+ 
+
+
+if __name__ == "__main__":
+    main()

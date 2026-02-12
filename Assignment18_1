@@ -1,0 +1,22 @@
+def Addition(Data):
+    Sum = 0
+    for num in Data:
+       Sum = Sum + num
+    return Sum
+
+
+
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+    Result = Addition(Data)
+    print("Addition is: ",Result)
+
+if __name__ == "__main__":
+    main()
+ 

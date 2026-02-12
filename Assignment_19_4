@@ -1,0 +1,47 @@
+from functools import reduce
+
+def even(Data):
+   return Data % 2 == 0
+
+def square(Data):
+   return Data**2
+
+def addition(X,Y):
+   return X+Y
+
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+
+    FData = list(filter(even, Data))
+    print("Data After Filter",FData)
+
+
+
+
+
+
+
+
+
+
+
+
+
+    MData = list(map(square,FData))
+    print("Data After Map",MData)
+
+    RData = reduce(addition,MData)
+    print("Data After Reduce",RData)
+    
+    
+ 
+
+
+if __name__ == "__main__":
+    main()

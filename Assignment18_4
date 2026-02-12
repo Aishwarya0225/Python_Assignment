@@ -1,0 +1,24 @@
+def freq_of_Num(Data,freq_Num):
+    Count = 0
+    for num in Data:
+        
+        if num == freq_Num:
+            Count = Count +1
+    return Count
+
+
+
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+    freq_Num = int((input("Enter number for which you want to find elements:")))
+    Result = freq_of_Num(Data,freq_Num )
+    print("frequency of number " +str(freq_Num)+" is: ",Result)
+if __name__ == "__main__":
+    main()
+ 

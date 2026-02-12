@@ -1,0 +1,35 @@
+from functools import reduce
+
+def prime(Data): 
+     return (all(Data % i != 0 for i in range (2,Data-1)))
+
+def Multiply_by(Data):
+   return Data*2
+
+def Maximum(X,Y):
+   return max(X,Y)
+
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+
+    FData = list(filter(prime, Data))
+    print("Data After Filter",FData)
+
+    MData = list(map(Multiply_by,FData))
+    print("Data After Map",MData)
+
+    RData = reduce(Maximum,MData)
+    print("Data After Reduce",RData)
+    
+    
+ 
+
+
+if __name__ == "__main__":
+    main()

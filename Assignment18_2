@@ -1,0 +1,24 @@
+def Maximum(Data):
+    Maximum_Num = Data[0] 
+    for num in Data:
+       if num > Maximum_Num:
+          Maximum_Num = num
+    return Maximum_Num
+
+
+
+
+def main():
+    
+    Count = int((input("Enter number of elements:")))
+    Data = []
+    for i in range(Count):
+     Number = int(input("Enter Elements: "))
+     Data.append(Number)
+    print(Data)
+    Result = Maximum(Data)
+    print("Maximum number is: ",Result)
+
+if __name__ == "__main__":
+    main()
+ 

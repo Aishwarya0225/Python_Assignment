@@ -1,0 +1,19 @@
+power_of_two = lambda X : 2**X
+Multiplication = lambda X,Y : X*Y
+
+
+
+def main():
+    Number = int(input("Enter Number for which you want to find power of 2: "))
+    Result = power_of_two(Number)
+    print("Power of 2: ",Result)
+
+    print("Multiplication of two number using lambda function")
+    Number1 = int(input("Enter first number: "))
+    Number2 = int(input("Enter second number: "))
+    Result2 = Multiplication(Number1,Number2)
+    print("Multiplication is: ",Result2)
+
+
+if __name__ == "__main__":
+    main()
